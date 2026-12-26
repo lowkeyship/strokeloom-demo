@@ -380,3 +380,7 @@ textarea.code:focus { border-color: var(--accent); box-shadow: 0 0 0 3px color-m
   .brand__mark { width: 24px; height: 24px; }
   .topbar__actions .btn--sm { padding: 0 10px; }
 }
+
+/* ---------- crosslink (2026-12-26): quiet Vergeform Studio line at footer end ---------- */
+.footer__xlink { margin: 12px 0 0; font-size: 12.5px; }
+.footer__xlink a { display: inline; padding: 0; text-decoration: underline; }
